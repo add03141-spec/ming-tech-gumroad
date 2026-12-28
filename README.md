@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the four kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the six kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -28,6 +28,18 @@ https://addictor68.gumroad.com/
    Gumroad: https://addictor68.gumroad.com/l/micvdw  
    Preview: `assets/pins/dev-seo-micro-tools-12.jpg`
 
+### Design Templates (No-Code)
+
+5. **Minimalist Pinterest Pin & Social Media Template Kit** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, MIT / commercial license)  
+   Gumroad: https://addictor68.gumroad.com/l/hlhmt  
+   Preview: `assets/pins/pinterest-template-kit-14.jpg`
+
+### Productivity & Creator Tools
+
+6. **Solo Creator & Digital Product Launch OS** — $15 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use license)  
+   Gumroad: https://addictor68.gumroad.com/l/wbuzck  
+   Preview: `assets/pins/solo-creator-launch-os-15.jpg`
+
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
 | File | Product | Angle |
@@ -38,18 +50,20 @@ https://addictor68.gumroad.com/
 | `web-tools-grid-12.jpg` | Web Converter & Utility Tools Source Pack ($12) | 6-in-1 grid |
 | `web-tools-no-ads-12.jpg` | Web Converter & Utility Tools Source Pack ($12) | No-ads comparison |
 | `dev-seo-micro-tools-12.jpg` | Developer & SEO Micro-Tools Source Pack ($12) | 6-tool grid |
+| `pinterest-template-kit-14.jpg` | Minimalist Pinterest Pin & Social Media Template Kit ($14) | 20 minimalist Pin templates |
+| `solo-creator-launch-os-15.jpg` | Solo Creator & Digital Product Launch OS ($15) | Checklists, UTM tracking, profit |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 4 product cards in two categories with Gumroad links, 6-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 6 product cards in four categories with Gumroad links, 8-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All six Pin images (self-contained)
+- `assets/pins/` — All eight Pin images (self-contained)
 
 ## Contact
 
