@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the six kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the eight kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -33,12 +33,18 @@ https://addictor68.gumroad.com/
 5. **Minimalist Pinterest Pin & Social Media Template Kit** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, MIT / commercial license)  
    Gumroad: https://addictor68.gumroad.com/l/hlhmt  
    Preview: `assets/pins/pinterest-template-kit-14.jpg`
+7. **Digital Product Mockup & Store Cover Template Kit** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, MIT / commercial license)  
+   Gumroad: https://addictor68.gumroad.com/l/brmpdc  
+   Preview: `assets/pins/product-mockup-cover-kit-14.jpg`
 
 ### Productivity & Creator Tools
 
 6. **Solo Creator & Digital Product Launch OS** — $15 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use license)  
    Gumroad: https://addictor68.gumroad.com/l/wbuzck  
    Preview: `assets/pins/solo-creator-launch-os-15.jpg`
+8. **Creator Email List & Audience Growth OS** — $15 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use license; no resale or redistribution of the files)  
+   Gumroad: https://addictor68.gumroad.com/l/hrxtzr  
+   Preview: `assets/pins/email-growth-os-15.jpg`
 
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
@@ -52,18 +58,20 @@ https://addictor68.gumroad.com/
 | `dev-seo-micro-tools-12.jpg` | Developer & SEO Micro-Tools Source Pack ($12) | 6-tool grid |
 | `pinterest-template-kit-14.jpg` | Minimalist Pinterest Pin & Social Media Template Kit ($14) | 20 minimalist Pin templates |
 | `solo-creator-launch-os-15.jpg` | Solo Creator & Digital Product Launch OS ($15) | Checklists, UTM tracking, profit |
+| `product-mockup-cover-kit-14.jpg` | Digital Product Mockup & Store Cover Template Kit ($14) | Store covers, device mockups, carousel slides |
+| `email-growth-os-15.jpg` | Creator Email List & Audience Growth OS ($15) | Lead magnets, email sequences, audience growth and revenue |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 6 product cards in four categories with Gumroad links, 8-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 8 product cards in four categories with Gumroad links, 10-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All eight Pin images (self-contained)
+- `assets/pins/` — All ten Pin images (self-contained)
 
 ## Contact
 
