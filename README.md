@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the eight kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the ten kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -36,6 +36,9 @@ https://addictor68.gumroad.com/
 7. **Digital Product Mockup & Store Cover Template Kit** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, MIT / commercial license)  
    Gumroad: https://addictor68.gumroad.com/l/brmpdc  
    Preview: `assets/pins/product-mockup-cover-kit-14.jpg`
+10. **Brand Identity Kit Template Set** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, MIT / commercial license; 49 files)  
+   Gumroad: https://addictor68.gumroad.com/l/cegldb  
+   Preview: `assets/pins/brand-identity-kit-14.jpg`
 
 ### Productivity & Creator Tools
 
@@ -45,6 +48,12 @@ https://addictor68.gumroad.com/
 8. **Creator Email List & Audience Growth OS** — $15 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use license; no resale or redistribution of the files)  
    Gumroad: https://addictor68.gumroad.com/l/hrxtzr  
    Preview: `assets/pins/email-growth-os-15.jpg`
+
+### Finance Planners
+
+9. **2027 Personal Budget & Debt Payoff Planner** — $15 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use license; no resale or redistribution of the files; 18 files; planning tool, not financial advice)  
+   Gumroad: https://addictor68.gumroad.com/l/zflgn  
+   Preview: `assets/pins/budget-debt-planner-15.jpg`
 
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
@@ -60,18 +69,20 @@ https://addictor68.gumroad.com/
 | `solo-creator-launch-os-15.jpg` | Solo Creator & Digital Product Launch OS ($15) | Checklists, UTM tracking, profit |
 | `product-mockup-cover-kit-14.jpg` | Digital Product Mockup & Store Cover Template Kit ($14) | Store covers, device mockups, carousel slides |
 | `email-growth-os-15.jpg` | Creator Email List & Audience Growth OS ($15) | Lead magnets, email sequences, audience growth and revenue |
+| `budget-debt-planner-15.jpg` | 2027 Personal Budget & Debt Payoff Planner ($15) | Budget, savings goals, debt payoff, subscriptions |
+| `brand-identity-kit-14.jpg` | Brand Identity Kit Template Set ($14) | Brand guidelines, avatars, social banners, logo placeholders |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 8 product cards in four categories with Gumroad links, 10-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 10 product cards in five categories with Gumroad links, 12-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All ten Pin images (self-contained)
+- `assets/pins/` — All twelve Pin images (self-contained)
 
 ## Contact
 
