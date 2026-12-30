@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the fourteen kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the eighteen kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -69,6 +69,18 @@ https://addictor68.gumroad.com/
 14. **Vintage Botanical Junk Journal Printable Kit** — $12 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
    Gumroad: https://addictor68.gumroad.com/l/fotilj  
    Preview: `assets/pins/vintage-botanical-ephemera-12.jpg`
+15. **Cozy Corner Design Bundle — 40 Print-on-Demand PNG Designs** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, personal and commercial printing use for finished physical products and print-on-demand listings; no resale or redistribution of the original files; no trademark registration)  
+   Gumroad: https://addictor68.gumroad.com/l/oppyl  
+   Preview: `assets/cozy-corner-design-bundle.png`
+16. **Cozy Corner Design Bundle 2 — 30 Print-on-Demand PNG Designs** — $14 USD (one-time purchase, instant `.zip` download via Gumroad, personal and commercial printing use for finished physical products and print-on-demand listings; no resale or redistribution of the original files)  
+   Gumroad: https://addictor68.gumroad.com/l/ltreub  
+   Preview: `assets/cozy-corner-design-bundle-2.png`
+17. **Kyoto Sakura Teahouse 3D Paper Diorama Kit** — $9 USD (One-time purchase, instant `.zip` download via Gumroad, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
+   Gumroad: https://addictor68.gumroad.com/l/tdevjl  
+   Preview: `assets/pins/kyoto-teahouse-diorama-9.jpg`
+18. **Spring Garden Paper Doll Dress-Up Kit** — $8 USD (One-time purchase, instant `.zip` download via Gumroad, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
+   Gumroad: https://addictor68.gumroad.com/l/thkwzv  
+   Preview: `assets/pins/spring-paper-doll-8.jpg`
 
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
@@ -90,18 +102,20 @@ https://addictor68.gumroad.com/
 | `business-stationery-14.jpg` | Business Card, Letterhead & Invoice Template Set ($14) | Business cards, letterheads, invoices, business stationery |
 | `valentine-clipart-11.jpg` | Valentine's Day Watercolor Clipart Pack ($11) | Watercolor-style clipart, cards, stickers |
 | `vintage-botanical-ephemera-12.jpg` | Vintage Botanical Junk Journal Printable Kit ($12) | Botanical illustrations, journaling pages, cut-out ephemera |
+| `kyoto-teahouse-diorama-9.jpg` | Kyoto Sakura Teahouse 3D Paper Diorama Kit ($9) | 3D paper diorama, Kyoto sakura teahouse, miniature props |
+| `spring-paper-doll-8.jpg` | Spring Garden Paper Doll Dress-Up Kit ($8) | Paper dolls, spring outfits, garden play stage |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 14 product cards in six categories with Gumroad links, 16-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 18 product cards in six categories with Gumroad links, 18-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All sixteen Pin images (self-contained)
+- `assets/pins/` — All eighteen Pin images (self-contained)
 
 ## Contact
 
