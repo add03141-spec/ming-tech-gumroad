@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the eighteen kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twenty kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -81,6 +81,15 @@ https://addictor68.gumroad.com/
 18. **Spring Garden Paper Doll Dress-Up Kit** — $8 USD (One-time purchase, instant `.zip` download via Gumroad, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
    Gumroad: https://addictor68.gumroad.com/l/thkwzv  
    Preview: `assets/pins/spring-paper-doll-8.jpg`
+19. **Spring Wedding Watercolor Floral Clipart Bundle** — $11 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves; 30 files)  
+   Gumroad: https://addictor68.gumroad.com/l/quukfz  
+   Preview: `assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg`
+
+### Fonts & Typography
+
+20. **Linden Serif — Editorial Display Font Family** — $12 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves; 13 files)  
+   Gumroad: https://addictor68.gumroad.com/l/qvuyna  
+   Preview: `assets/pins/linden-serif-editorial-font-family-12.jpg`
 
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
@@ -104,18 +113,20 @@ https://addictor68.gumroad.com/
 | `vintage-botanical-ephemera-12.jpg` | Vintage Botanical Junk Journal Printable Kit ($12) | Botanical illustrations, journaling pages, cut-out ephemera |
 | `kyoto-teahouse-diorama-9.jpg` | Kyoto Sakura Teahouse 3D Paper Diorama Kit ($9) | 3D paper diorama, Kyoto sakura teahouse, miniature props |
 | `spring-paper-doll-8.jpg` | Spring Garden Paper Doll Dress-Up Kit ($8) | Paper dolls, spring outfits, garden play stage |
+| `linden-serif-editorial-font-family-12.jpg` | Linden Serif — Editorial Display Font Family ($12) | Editorial display serif, Regular and Bold, desktop and web fonts |
+| `spring-wedding-watercolor-floral-clipart-11.jpg` | Spring Wedding Watercolor Floral Clipart Bundle ($11) | Watercolor wedding florals, bouquets, wreaths, gold frames |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 18 product cards in six categories with Gumroad links, 18-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 20 product cards in seven categories with Gumroad links, 20-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All eighteen Pin images (self-contained)
+- `assets/pins/` — All twenty Pin images (self-contained)
 
 ## Contact
 
