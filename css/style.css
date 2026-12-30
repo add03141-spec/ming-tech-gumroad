@@ -365,3 +365,6 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
   .product-grid { gap: 34px; margin-bottom: 68px; }
   .product-body { padding: 28px 30px 30px; }
 }
+
+/* --- Impeccable polish pass: brand tap target --- */
+.brand { min-height: 44px; }
