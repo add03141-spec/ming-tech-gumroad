@@ -1,24 +1,23 @@
-/* Ming Tech Kits — Gumroad storefront
-   Crisp editorial palette: light slate surfaces, deep slate ink, slate-blue accent, rose CTAs. */
+/* Ming Tech — Gumroad storefront (shared Ming Tech brand: warm paper, deep green, amber CTA, Fraunces + Inter). */
 
 :root {
-  --bg: #F8FAFC;
+  --bg: #f6f4ec;
   --surface: #FFFFFF;
-  --ink: #0F172A;
-  --ink-soft: #475569;
-  --muted: #64748B;
-  --line: #E2E8F0;
-  --line-strong: #CBD5E1;
-  --accent: #1E3A5F;
-  --accent-deep: #142A47;
-  --accent-tint: #E8EEF6;
-  --cta: #E11D48;
-  --cta-hover: #BE123C;
-  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --ink: #17251e;
+  --ink-soft: #43524a;
+  --muted: #5f6f64;
+  --line: #ded9c8;
+  --line-strong: #c4bda4;
+  --accent: #1B4332;
+  --accent-deep: #123524;
+  --accent-tint: #e3efe6;
+  --cta: #B45309;
+  --cta-hover: #92400E;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --radius: 18px;
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 10px 30px -12px rgba(15, 23, 42, 0.18);
+  --shadow-sm: 0 1px 2px rgba(23, 37, 30, 0.05);
+  --shadow-md: 0 10px 30px -12px rgba(23, 37, 30, 0.18);
   --header-h: 68px;
 }
 
@@ -59,7 +58,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
 /* ---------- Header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(246, 244, 236, 0.94);
   backdrop-filter: saturate(160%) blur(10px);
   -webkit-backdrop-filter: saturate(160%) blur(10px);
   border-bottom: 1px solid var(--line);
@@ -70,9 +69,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
   flex: 0 0 auto;
   width: 40px; height: 40px; border-radius: 12px;
   display: grid; place-items: center;
-  background: var(--accent); color: #fff;
-  font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: 0.02em;
-  box-shadow: inset 0 -3px 0 var(--cta);
+  background: var(--accent); color: #f6f4ec;
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 17px; letter-spacing: -0.01em; }
@@ -206,7 +203,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
   aspect-ratio: 2 / 3; object-fit: cover; object-position: top;
   border-radius: 12px 12px 0 0;
   border: 1px solid var(--line); border-bottom: 0;
-  box-shadow: 0 -2px 18px -8px rgba(15, 23, 42, 0.25);
+  box-shadow: 0 -2px 18px -8px rgba(23, 37, 30, 0.25);
 }
 .price-badge {
   position: absolute; top: 14px; right: 14px;
@@ -278,18 +275,19 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
 .site-footer a { color: #E2E8F0; }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; }
 .brand-light { color: #fff; }
-.brand-light .brand-sub { color: #94A3B8; }
-.brand-light .brand-mark { background: #fff; color: var(--accent); }
+.brand-light .brand-sub { color: #b5c3bc; }
+.brand-mark svg { width: 20px; height: 20px; }
+.brand-light .brand-mark { background: var(--accent); color: #f6f4ec; border: 1px solid rgba(246, 244, 236, 0.35); }
 .footer-brand p { margin: 14px 0 18px; max-width: 44ch; font-size: 15px; }
-.btn-footer { background: transparent; color: #fff; border-color: #334155; min-height: 48px; }
+.btn-footer { background: transparent; color: #fff; border-color: #43524a; min-height: 48px; }
 .btn-footer:hover { border-color: #fff; background: rgba(255,255,255,0.06); }
 .site-footer h3 { color: #fff; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 12px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .site-footer li a { text-decoration: none; font-size: 15px; }
 .site-footer li a:hover { text-decoration: underline; color: #fff; }
 .footer-bottom {
-  margin-top: 34px; padding-top: 20px; border-top: 1px solid #1E293B;
-  display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; color: #94A3B8;
+  margin-top: 34px; padding-top: 20px; border-top: 1px solid #2c3a32;
+  display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; color: #b5c3bc;
 }
 .footer-bottom p { margin: 0; }
 
