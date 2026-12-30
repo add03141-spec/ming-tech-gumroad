@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twelve kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the fourteen kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -61,6 +61,15 @@ https://addictor68.gumroad.com/
    Gumroad: https://addictor68.gumroad.com/l/qjcgd  
    Preview: `assets/pins/freelancer-tax-tracker-15.jpg`
 
+### Printables & Clipart
+
+13. **Valentine's Day Watercolor Clipart Pack** — $11 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
+   Gumroad: https://addictor68.gumroad.com/l/fberfu  
+   Preview: `assets/pins/valentine-clipart-11.jpg`
+14. **Vintage Botanical Junk Journal Printable Kit** — $12 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
+   Gumroad: https://addictor68.gumroad.com/l/fotilj  
+   Preview: `assets/pins/vintage-botanical-ephemera-12.jpg`
+
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
 | File | Product | Angle |
@@ -79,18 +88,20 @@ https://addictor68.gumroad.com/
 | `brand-identity-kit-14.jpg` | Brand Identity Kit Template Set ($14) | Brand guidelines, avatars, social banners, logo placeholders |
 | `freelancer-tax-tracker-15.jpg` | Freelancer Bookkeeping & Tax Savings Spreadsheet ($15) | Income, expenses, invoices, tax set-aside |
 | `business-stationery-14.jpg` | Business Card, Letterhead & Invoice Template Set ($14) | Business cards, letterheads, invoices, business stationery |
+| `valentine-clipart-11.jpg` | Valentine's Day Watercolor Clipart Pack ($11) | Watercolor-style clipart, cards, stickers |
+| `vintage-botanical-ephemera-12.jpg` | Vintage Botanical Junk Journal Printable Kit ($12) | Botanical illustrations, journaling pages, cut-out ephemera |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 12 product cards in five categories with Gumroad links, 14-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 14 product cards in six categories with Gumroad links, 16-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All fourteen Pin images (self-contained)
+- `assets/pins/` — All sixteen Pin images (self-contained)
 
 ## Contact
 
