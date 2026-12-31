@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twenty-three kits and one ebook sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twenty-three kits and two ebooks sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -100,6 +100,10 @@ https://addictor68.gumroad.com/
    Gumroad: https://addictor68.gumroad.com/l/esuum  
    Preview: `assets/pins/first-time-homeowner-calm-maintenance-system-7.jpg`
 
+25. **The Homeowner's Calm Energy-Saving System** — $6.99 USD (one-time purchase, instant EPUB + 59-page PDF download via Gumroad; personal use only; no resale or redistribution)  
+   Gumroad: https://addictor68.gumroad.com/l/cpqhot  
+   Preview: `assets/pins/homeowner-calm-energy-saving-system-7.jpg`
+
 ## Pin images (`assets/pins/`, 1000×1500 JPG)
 
 | File | Product | Angle |
@@ -126,18 +130,19 @@ https://addictor68.gumroad.com/
 | `spring-wedding-watercolor-floral-clipart-11.jpg` | Spring Wedding Watercolor Floral Clipart Bundle ($11) | Watercolor wedding florals, bouquets, wreaths, gold frames |
 | `vintage-paris-travel-ephemera-kit-12.jpg` | Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit ($12) | Vintage Paris and Grand Tour travel ephemera, postcards, tickets, stamps, luggage labels |
 | `first-time-homeowner-calm-maintenance-system-7.jpg` | The First-Time Homeowner's Calm Maintenance System ($6.99) | Illustrated first-time homeowner ebook cover |
+| `homeowner-calm-energy-saving-system-7.jpg` | The Homeowner's Calm Energy-Saving System ($6.99) | Illustrated home energy-saving ebook cover |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 24 product cards in eight categories with Gumroad links, 22-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 25 product cards in eight categories with Gumroad links, 23-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twenty-two Pin images (self-contained)
+- `assets/pins/` — All twenty-three Pin images (self-contained)
 
 ## Contact
 
