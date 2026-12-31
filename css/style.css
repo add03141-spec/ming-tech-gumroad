@@ -368,3 +368,15 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
 
 /* --- Impeccable polish pass: brand tap target --- */
 .brand { min-height: 44px; }
+
+/* Ebooks: full-width purchase button on mobile */
+@media (max-width: 767px) {
+  #homeowner-calm-energy-saving-system a.btn-buy {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+  }
+}
