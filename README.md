@@ -1,6 +1,6 @@
 # Ming Tech Kits — Gumroad Storefront
 
-A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twenty kits sold on **Gumroad**. Deployed on GitHub Pages.
+A fast, zero-build, pure HTML5 / CSS3 / Vanilla JS single-page digital storefront for **Ming Tech Kits** (Digital Kits & Source Packs), showcasing the twenty-one kits sold on **Gumroad**. Deployed on GitHub Pages.
 
 Live URL:  
 https://add03141-spec.github.io/ming-tech-gumroad/
@@ -84,6 +84,9 @@ https://addictor68.gumroad.com/
 19. **Spring Wedding Watercolor Floral Clipart Bundle** — $11 USD (one-time purchase, instant `.zip` download via Gumroad, commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves; 30 files)  
    Gumroad: https://addictor68.gumroad.com/l/quukfz  
    Preview: `assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg`
+21. **Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit** — $12 USD (one-time purchase, instant `.zip` download via Gumroad, personal and small commercial use: print unlimited times and sell finished handmade journals and crafts; no resale, sharing, or redistribution of the digital files themselves; 48 files)  
+   Gumroad: https://addictor68.gumroad.com/l/hcsjr  
+   Preview: `assets/pins/vintage-paris-travel-ephemera-kit-12.jpg`
 
 ### Fonts & Typography
 
@@ -115,18 +118,19 @@ https://addictor68.gumroad.com/
 | `spring-paper-doll-8.jpg` | Spring Garden Paper Doll Dress-Up Kit ($8) | Paper dolls, spring outfits, garden play stage |
 | `linden-serif-editorial-font-family-12.jpg` | Linden Serif — Editorial Display Font Family ($12) | Editorial display serif, Regular and Bold, desktop and web fonts |
 | `spring-wedding-watercolor-floral-clipart-11.jpg` | Spring Wedding Watercolor Floral Clipart Bundle ($11) | Watercolor wedding florals, bouquets, wreaths, gold frames |
+| `vintage-paris-travel-ephemera-kit-12.jpg` | Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit ($12) | Vintage Paris and Grand Tour travel ephemera, postcards, tickets, stamps, luggage labels |
 
 Public image URLs follow the pattern `https://add03141-spec.github.io/ming-tech-gumroad/assets/pins/<file>`.
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 20 product cards in seven categories with Gumroad links, 20-image Pin Preview Gallery, why-buy-once, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 21 product cards in seven categories with Gumroad links, 21-image Pin Preview Gallery, why-buy-once, FAQ, footer)
 - `css/style.css` — Crisp editorial design system (light slate surfaces, deep slate ink, slate-blue accent, rose CTAs), mobile-first for Pinterest traffic
 - `js/main.js` — Mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twenty Pin images (self-contained)
+- `assets/pins/` — All twenty-one Pin images (self-contained)
 
 ## Contact
 
